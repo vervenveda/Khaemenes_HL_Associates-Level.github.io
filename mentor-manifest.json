@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "sourceId": "khaemenes.associates",
+  "name": "Khaemenes Higher Learning Associate-Level Certificate",
+  "classification": "educational",
+  "homepage": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/",
+  "mentorSearchable": true,
+  "audiences": [
+    "higher-learning",
+    "adult",
+    "parent"
+  ],
+  "roles": [
+    "parent",
+    "educator"
+  ],
+  "inventoryAuthority": "source-owned-reference-doorways",
+  "resources": [
+    {
+      "id": "shared-core",
+      "title": "Shared Collegiate Core",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "higher learning",
+        "shared core"
+      ],
+      "tags": [
+        "higher learning",
+        "shared core"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "arts",
+      "title": "Arts, Studio Practice & Creative Enterprise",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/programs/arts/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "art",
+        "creative enterprise"
+      ],
+      "tags": [
+        "art",
+        "creative enterprise"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "academic-language",
+      "title": "Academic Language, Research & College Communication",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/academic-language-research/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "academic writing",
+        "research"
+      ],
+      "tags": [
+        "academic writing",
+        "research"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "critical-thinking",
+      "title": "Critical Thinking, Logic & Evidence",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/critical-thinking-evidence/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "logic",
+        "evidence",
+        "critical thinking"
+      ],
+      "tags": [
+        "logic",
+        "evidence",
+        "critical thinking"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "quantitative-reasoning",
+      "title": "Quantitative Reasoning & Statistics",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/quantitative-reasoning/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "statistics",
+        "probability"
+      ],
+      "tags": [
+        "statistics",
+        "probability"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "digital-literacy",
+      "title": "Digital Literacy, Information Verification & Research Tools",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/digital-information-literacy/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "digital literacy",
+        "information verification"
+      ],
+      "tags": [
+        "digital literacy",
+        "information verification"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    },
+    {
+      "id": "world-humanities",
+      "title": "World Humanities, Culture & Ethical Inquiry",
+      "url": "https://vervenveda.com/Khaemenes_HL_Associates-Level.github.io/courses/core/world-humanities/index.html",
+      "description": "Source-owned educational or creative reference doorway; content, safety, rights and readiness require separate review.",
+      "classification": "educational",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "humanities",
+        "culture",
+        "ethics"
+      ],
+      "tags": [
+        "humanities",
+        "culture",
+        "ethics"
+      ],
+      "mentorEligible": true,
+      "requiresExplicitQuery": true,
+      "resourceType": "reference-doorway",
+      "inventoryAuthority": "source-owned-reference-doorways",
+      "policyTags": [
+        "reference-only",
+        "no-training-approval"
+      ]
+    }
+  ],
+  "discoveryBoundary": {
+    "trainingApproved": false,
+    "automaticTranscriptCredit": false,
+    "scope": "Explicit-query parent/educator reference discovery only. Not content retrieval, private record access, training approval or certification.",
+    "sourceRevision": "e27b5ed545a6bd39d35bbf584f7cdbfd583583d1"
+  },
+  "updated": "2026-11-29"
+}
